@@ -16,7 +16,7 @@ require (
 	github.com/urfave/cli/v3 v3.14.0
 	go.podman.io/podman/v6 v6.2.1
 	golang.org/x/crypto v0.60.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	sigs.k8s.io/yaml v1.6.0
 )
 
