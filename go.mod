@@ -13,7 +13,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/tmc/scp v0.0.0-20170824174625-f7b48647feef
 	github.com/urfave/cli-docs/v3 v3.2.0
-	github.com/urfave/cli/v3 v3.15.0
+	github.com/urfave/cli/v3 v3.15.2
 	go.podman.io/podman/v6 v6.2.1
 	golang.org/x/crypto v0.61.0
 	golang.org/x/sys v0.51.0
